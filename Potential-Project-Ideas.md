@@ -1,0 +1,6 @@
+1) A job board aimed specifically at women for tech jobs, designed to address concerns they might have about working in a tech company. For example, a common reason for not pursuing a career is a worry about gender imbalance in the workplace, so the job listing could show the % of male/female workers. Some people require more flexible schedules to balance family obligations so companies could offer 4 days week/flexible timetables. We could have a list of jobs with little badges to indicate these benefits, and a search page to filter by these criteria.
+
+2) A mentoring platform to be used within accompany. This would be aimed at retaining female employees by providing support/guidance by matching them with someone willing to mentor them. People could sign up as mentors, offer contact details, maybe some sort of calendar to book phone calls with mentor like the calendly system we use for the code institute mentor meetings.
+
+3) Outreach platform for teenagers making career choices during Leaving cert - this could be a resource site aimed at helping the pipeline problem - the fact that fewer women choose STEM degrees in the first place, so a site offering statistics on potential earnings, interviews on the realities of working a tech job, showcase of successful female leaders etc could be interesting
+
