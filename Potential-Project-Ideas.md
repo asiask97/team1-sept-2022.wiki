@@ -9,3 +9,9 @@
  5) I found a statics on gender gap in IT and it said that 78% of students can't name a famous woman in IT so we could try to educate people on that and have a nice website that shows famous women in tech to inspire more girls into into IT so there is less of inequality or something.
 
 6) It would be just a typical information website with facts and statistics and we could maybe add few animations and such to make it look nice. 
+
+7) A website encourages women/young girls to code. 
+- showcase successful women coders 
+- showcase coding is not hard 
+- learn coding resources
+8) A quiz game testing the users’ knowledge about the gender gap in the workplace. (using relevant statistics as questions)
