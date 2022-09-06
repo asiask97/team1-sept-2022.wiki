@@ -4,3 +4,8 @@
 
 3) Outreach platform for teenagers making career choices during Leaving cert - this could be a resource site aimed at helping the pipeline problem - the fact that fewer women choose STEM degrees in the first place, so a site offering statistics on potential earnings, interviews on the realities of working a tech job, showcase of successful female leaders etc could be interesting
 
+4) I didn't come up with it but I absolutely love the idea of a job board. We could have a front end and small backend. On frontend we could have job listings from companies' that register and post a job advertisement looking for women as a equal opportunity employer. On backend we could have the database to hold accounts and job posts.
+
+ 5) I found a statics on gender gap in IT and it said that 78% of students can't name a famous woman in IT so we could try to educate people on that and have a nice website that shows famous women in tech to inspire more girls into into IT so there is less of inequality or something.
+
+6) It would be just a typical information website with facts and statistics and we could maybe add few animations and such to make it look nice. 
