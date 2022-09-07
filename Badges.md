@@ -1,4 +1,4 @@
-Flexible Schedule
+Flexible Schedule /n
 4 Day Week
 Good gender balance in company
 Realistic experience requirements
