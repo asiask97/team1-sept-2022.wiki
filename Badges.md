@@ -11,3 +11,5 @@ Diverse interview panels - at least one woman on panel <br>
 LGBTQIA+ Friendly <br>
 Open to Bootcamp graduates/conversion courses <br>
 Open to career switchers/career gaps <br>
+Part time <br>
+Work Remotely <br>
