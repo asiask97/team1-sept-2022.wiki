@@ -2,3 +2,4 @@
 # Color Palette
 ## Bright colors for badges.
 ## White and dark grey for background and text.
+(red may need to be altered to have a bigger difference)
