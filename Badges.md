@@ -1,13 +1,13 @@
-Flexible Schedule /n
-4 Day Week
-Good gender balance in company
-Realistic experience requirements
-Health Insurance
-Childcare
-Mentoring program
-Zero-tolerance policy for workplace harassment
-Committed to closing gender pay gap
-Diverse interview panels - at least one woman on panel
-LGBTQIA+ Friendly
-Open to Bootcamp graduates/conversion courses
-Open to career switchers/career gaps
+Flexible Schedule <br>
+4 Day Week <br>
+Good gender balance in company <br>
+Realistic experience requirements <br>
+Health Insurance <br>
+Childcare <br>
+Mentoring program <br>
+Zero-tolerance policy for workplace harassment <br> 
+Committed to closing gender pay gap <br>
+Diverse interview panels - at least one woman on panel <br>
+LGBTQIA+ Friendly <br>
+Open to Bootcamp graduates/conversion courses <br>
+Open to career switchers/career gaps <br>
